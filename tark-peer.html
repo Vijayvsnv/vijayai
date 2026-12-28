@@ -4,8 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Tark Peer — English Conversation App</title>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/pages.css">
     <style>
@@ -38,14 +37,11 @@
             width: 72px; height: 72px; border-radius: 20px;
             background: #fff;
             display: flex; align-items: center; justify-content: center;
-            box-shadow: 0 0 30px rgba(65,113,184,0.3);
             overflow: hidden; flex-shrink: 0;
         }
         .app-icon-box img { width: 100%; height: 100%; object-fit: contain; }
         .app-name { font-size: 48px; font-weight: 800; margin: 0;
-            background: linear-gradient(90deg, #F05423, #FCC211, #39C6F4);
-            background-size: 300%; -webkit-background-clip: text; background-clip: text;
-            -webkit-text-fill-color: transparent; animation: gradientShift 5s ease infinite;
+            color: var(--text-main);
         }
 
         .app-tagline {
@@ -71,10 +67,9 @@
 
         .download-btn {
             display: inline-flex; align-items: center; gap: 12px;
-            background: linear-gradient(135deg, #4171B8, #F05423);
+            background: #2f5fa3;
             color: #fff; padding: 16px 36px; border-radius: 12px;
             font-size: 18px; font-weight: 700; text-decoration: none;
-            box-shadow: 0 0 30px rgba(65,113,184,0.35);
             transition: all 0.3s ease; border: none; cursor: pointer;
         }
         .download-btn:hover {
@@ -89,7 +84,7 @@
             width: 240px; height: 480px;
             background: #111; border-radius: 36px;
             border: 2px solid #222;
-            box-shadow: 0 0 60px rgba(65,113,184,0.2), 0 40px 80px rgba(0,0,0,0.6);
+            
             position: relative; overflow: hidden;
             display: flex; flex-direction: column;
         }
@@ -264,7 +259,7 @@
                 <a href="services.html">Services</a>
                 <a href="projects.html">Projects</a>
                 <a href="contact.html">Contact</a>
-                <a href="tark-peer.html" style="color:#F05423;font-weight:600;display:flex;align-items:center;gap:6px;"><img src="images/tark-peer-icon.png" style="width:18px;height:18px;border-radius:4px;object-fit:contain;background:#fff;" alt="">Tark Peer</a>
+                <a href="tark-peer.html">Tark Peer</a>
             </div>
             <a href="contact.html" class="btn btn-primary nav-btn">Hire Me</a>
             <button class="hamburger" id="hamburger-btn">
@@ -278,7 +273,7 @@
         <a href="services.html">Services</a>
         <a href="projects.html">Projects</a>
         <a href="contact.html">Contact</a>
-        <a href="tark-peer.html" style="color:#F05423;font-weight:600;display:flex;align-items:center;gap:8px;"><img src="images/tark-peer-icon.png" style="width:20px;height:20px;border-radius:4px;background:#fff;" alt="">Tark Peer</a>
+        <a href="tark-peer.html">Tark Peer</a>
     </div>
 
     <!-- Hero -->
@@ -288,7 +283,7 @@
             <div class="app-orb-2"></div>
         </div>
         <div class="app-hero-inner">
-            <div class="app-hero-text" data-aos="fade-up">
+            <div class="app-hero-text">
                 <div class="app-name-row">
                     <div class="app-icon-box">
                         <img src="images/tark-peer-icon.png" alt="Tark Peer Icon">
@@ -328,7 +323,7 @@
                 </p>
             </div>
 
-            <div class="app-hero-visual" data-aos="fade-left" data-aos-delay="200">
+            <div class="app-hero-visual">
                 <div class="phone-mockup">
                     <div class="phone-notch"></div>
                     <div class="phone-screen">
@@ -352,7 +347,7 @@
     </section>
 
     <!-- Stats -->
-    <div class="container" data-aos="fade-up">
+    <div class="container">
         <div class="stats-strip">
             <div class="stat-item">
                 <span class="stat-num">5</span>
@@ -378,53 +373,53 @@
     </div>
 
     <!-- Features -->
-    <section class="section container" data-aos="fade-up">
+    <section class="section container">
         <h2 class="section-title">Core Features</h2>
         <div class="grid-2" style="gap: 24px;">
 
-            <div class="feature-card" data-aos="fade-up">
+            <div class="feature-card">
                 <div class="feature-icon">📞</div>
                 <h3>Random Voice Calls</h3>
                 <p>Get matched with a random English learner instantly. Talk live for up to 30 minutes over high-quality Agora RTC audio. Real conversations, real practice.</p>
             </div>
 
-            <div class="feature-card" data-aos="fade-up" data-aos-delay="100">
+            <div class="feature-card">
                 <div class="feature-icon">📚</div>
                 <h3>Guided Learning Topics</h3>
                 <p>5 progressive levels with 15 topics each — from Icebreakers to Debate Club. Each topic gives you a conversation starter to use in your next call.</p>
             </div>
 
-            <div class="feature-card" data-aos="fade-up" data-aos-delay="150">
+            <div class="feature-card">
                 <div class="feature-icon">🎮</div>
                 <h3>5 Interactive Games</h3>
                 <p>Vocabulary Quiz, Word Scramble, Fill in Blanks, Pronunciation Challenge (voice-checked), and Dictation. Three difficulty levels each, with stars and streaks.</p>
             </div>
 
-            <div class="feature-card" data-aos="fade-up" data-aos-delay="200">
+            <div class="feature-card">
                 <div class="feature-icon">👥</div>
                 <h3>Friends & Direct Calls</h3>
                 <p>Add people you meet as friends and call them directly — no queue needed. Send friend requests, accept or reject, and see real-time presence (online, in-call, offline).</p>
             </div>
 
-            <div class="feature-card" data-aos="fade-up" data-aos-delay="250">
+            <div class="feature-card">
                 <div class="feature-icon">📊</div>
                 <h3>Progress Tracking</h3>
                 <p>Track total calls, time spent, call streak, weekly comparison, game accuracy, and game day streak — all in one clean Progress tab.</p>
             </div>
 
-            <div class="feature-card" data-aos="fade-up" data-aos-delay="300">
+            <div class="feature-card">
                 <div class="feature-icon">⭐</div>
                 <h3>Call Rating System</h3>
                 <p>Rate your conversation partner after each call (1–5 stars). Builds community quality and helps the matching algorithm surface better partners over time.</p>
             </div>
 
-            <div class="feature-card" data-aos="fade-up" data-aos-delay="350">
+            <div class="feature-card">
                 <div class="feature-icon">🏠</div>
                 <h3>Group Voice Rooms</h3>
                 <p>Create or join private/public voice rooms with 2–10 members. Slot-based layout, live speaking indicators, and Agora multi-user audio — all in real time.</p>
             </div>
 
-            <div class="feature-card" data-aos="fade-up" data-aos-delay="400">
+            <div class="feature-card">
                 <div class="feature-icon">💬</div>
                 <h3>Real-Time Chat</h3>
                 <p>Chat with your friends between calls. Messages auto-delete after 24 hours — keeping conversations fresh and lightweight. See who's online, in a call, or offline with live presence indicators.</p>
@@ -434,20 +429,20 @@
     </section>
 
     <!-- How It Works -->
-    <section class="section container" data-aos="fade-up">
+    <section class="section container">
         <h2 class="section-title">How It Works</h2>
         <div class="steps-row" style="margin-top: 48px;">
-            <div class="step-card" data-aos="fade-up">
+            <div class="step-card">
                 <div class="step-num">1</div>
                 <h3>Sign Up Free</h3>
                 <p>Create your account in seconds. Complete your profile — name, age, country, and a preset avatar.</p>
             </div>
-            <div class="step-card" data-aos="fade-up" data-aos-delay="100">
+            <div class="step-card">
                 <div class="step-num">2</div>
                 <h3>Tap "Tark Here"</h3>
                 <p>Hit the big orange button. The app instantly matches you with another English learner ready to talk.</p>
             </div>
-            <div class="step-card" data-aos="fade-up" data-aos-delay="200">
+            <div class="step-card">
                 <div class="step-num">3</div>
                 <h3>Talk & Learn</h3>
                 <p>Have a real conversation. Use topic cards for ideas. Add them as friends after the call.</p>
@@ -456,39 +451,39 @@
     </section>
 
     <!-- Games -->
-    <section class="section container" data-aos="fade-up">
+    <section class="section container">
         <h2 class="section-title">Mini Games</h2>
         <p style="color: var(--text-muted); margin: -32px 0 40px 20px; font-size: 16px;">3 difficulty levels each — unlock as you progress</p>
         <div class="grid-2" style="gap: 16px;">
-            <div class="game-card" data-aos="fade-up">
+            <div class="game-card">
                 <div class="game-emoji">🧠</div>
                 <div class="game-info">
                     <h4>Vocabulary Quiz</h4>
                     <p>Pick the correct meaning from 4 choices</p>
                 </div>
             </div>
-            <div class="game-card" data-aos="fade-up" data-aos-delay="80">
+            <div class="game-card">
                 <div class="game-emoji">🔀</div>
                 <div class="game-info">
                     <h4>Word Scramble</h4>
                     <p>Unscramble shuffled letters to form the word</p>
                 </div>
             </div>
-            <div class="game-card" data-aos="fade-up" data-aos-delay="120">
+            <div class="game-card">
                 <div class="game-emoji">✏️</div>
                 <div class="game-info">
                     <h4>Fill in the Blanks</h4>
                     <p>Complete sentences with the missing word</p>
                 </div>
             </div>
-            <div class="game-card" data-aos="fade-up" data-aos-delay="160">
+            <div class="game-card">
                 <div class="game-emoji">🎤</div>
                 <div class="game-info">
                     <h4>Pronunciation Challenge</h4>
                     <p>Say the word aloud — mic checks your pronunciation</p>
                 </div>
             </div>
-            <div class="game-card" data-aos="fade-up" data-aos-delay="200">
+            <div class="game-card">
                 <div class="game-emoji">👂</div>
                 <div class="game-info">
                     <h4>Dictation</h4>
@@ -500,9 +495,9 @@
 
 
     <!-- Download CTA -->
-    <section class="container" style="padding-bottom: 100px;" data-aos="zoom-in">
+    <section class="container" style="padding-bottom: 100px;">
         <div class="download-cta">
-            <div style="display:inline-flex;align-items:center;gap:16px;background:#fff;padding:14px 28px;border-radius:16px;margin-bottom:28px;box-shadow:0 0 30px rgba(240,84,35,0.2);">
+            <div style="display:inline-flex;align-items:center;gap:16px;background:#fff;padding:14px 28px;border-radius:16px;margin-bottom:28px;border:1px solid var(--border-color);">
                 <img src="images/tark-peer-logo.png" alt="Tark Peer" style="height:48px;object-fit:contain;">
             </div>
             <h2>Ready to speak better English?</h2>
@@ -536,7 +531,7 @@
                 <a href="services.html">Services</a>
                 <a href="projects.html">Projects</a>
                 <a href="contact.html">Contact</a>
-                <a href="tark-peer.html" style="color:#F05423;font-weight:600;display:flex;align-items:center;gap:6px;"><img src="images/tark-peer-icon.png" style="width:18px;height:18px;border-radius:4px;object-fit:contain;background:#fff;" alt="">Tark Peer</a>
+                <a href="tark-peer.html">Tark Peer</a>
             </div>
             <div class="footer-social">
                 <a href="https://linkedin.com/in/vijay-vsnv" target="_blank" title="LinkedIn">
@@ -562,7 +557,6 @@
         </div>
     </footer>
 
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
     <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
     <script>
         document.addEventListener('DOMContentLoaded', () => {

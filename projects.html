@@ -4,8 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Projects | Vijay Bairagi</title>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/pages.css">
 </head>
@@ -22,7 +21,7 @@
                 <a href="services.html">Services</a>
                 <a href="projects.html">Projects</a>
                 <a href="contact.html">Contact</a>
-                <a href="tark-peer.html" style="color:#F05423;font-weight:600;display:flex;align-items:center;gap:6px;"><img src="images/tark-peer-icon.png" style="width:18px;height:18px;border-radius:4px;object-fit:contain;background:#fff;" alt="">Tark Peer</a>
+                <a href="tark-peer.html">Tark Peer</a>
             </div>
             <a href="contact.html" class="btn btn-primary nav-btn">Hire Me</a>
             <button class="hamburger" id="hamburger-btn">
@@ -37,125 +36,74 @@
         <a href="services.html">Services</a>
         <a href="projects.html">Projects</a>
         <a href="contact.html">Contact</a>
-        <a href="tark-peer.html" style="color:#F05423;font-weight:600;display:flex;align-items:center;gap:8px;"><img src="images/tark-peer-icon.png" style="width:20px;height:20px;border-radius:4px;background:#fff;" alt="">Tark Peer</a>
+        <a href="tark-peer.html">Tark Peer</a>
     </div>
 
     <header class="page-hero">
-        <div class="container" data-aos="fade-up">
+        <div class="container">
             <h1 class="page-title"><span>Projects</span></h1>
-            <p class="page-subtitle">A selection of my recent AI & ML work</p>
+            <p class="page-subtitle">Production AI systems, from multi-agent platforms to real-time computer vision</p>
         </div>
     </header>
 
     <section class="section container">
         <div class="grid-2">
-
-            <!-- Flagship: Smart Glasses Copilot -->
-            <div class="project-card" data-aos="fade-up" style="grid-column:1/-1;border-color:rgba(0,212,255,0.3);">
-                <div class="project-header">
-                    <span class="tag tag-cyan">Flagship · Agentic + Multimodal AI</span>
-                    <i data-lucide="glasses" style="color:var(--text-muted)"></i>
-                </div>
-                <h3>Agentic Vision Copilot on Smart Glasses</h3>
-                <p style="font-size:13px;color:var(--accent-cyan);margin:-8px 0 12px;font-weight:500;">ParnuAI OÜ · May 2026 – Present</p>
-                <p style="margin-bottom:12px;">Smart glasses that see what a field technician sees, hear their questions and answer in real time, across visits that last hours.</p>
-                <ul style="color:var(--text-muted);line-height:1.7;margin:0 0 24px;padding-left:20px;">
-                    <li><strong style="color:#fff;">Multi-agent system:</strong> a Gemini function-calling router delegates to 4 specialist agents. A pre-router that needs no LLM call saves ~800 ms per turn.</li>
-                    <li><strong style="color:#fff;">LLM-as-a-Judge:</strong> live vision and retrieval agents answer in parallel, and a judge model picks the grounded answer in under 2.5 s.</li>
-                    <li><strong style="color:#fff;">Cross-modal memory:</strong> video frames, captions and voice transcripts share one embedding space, so one query searches all three.</li>
-                    <li><strong style="color:#fff;">Real-time voice:</strong> two-way Gemini Live sessions with a Hinglish-aware wake word and tool calling.</li>
-                    <li><strong style="color:#fff;">Question to report:</strong> answers plain-language questions over job data, and turns photos and voice notes into compliance PDFs.</li>
+            <div class="project-card is-lead">
+                <span class="tag">Flagship, enterprise AI</span>
+                <h3>Enterprise AI copilot on smart glasses</h3>
+                <p class="project-meta">ParnuAI OÜ, May 2026 – Present</p>
+                <p>An AI expert on site with the technician. It sees what they see, hears their questions and answers in real time, across visits that last hours. I designed and built it as the sole engineer.</p>
+                <ul>
+                    <li><strong>A team of AI agents:</strong> 4 specialist agents work as one system. A router sends each question to the right expert and skips the LLM when it isn't needed, saving ~800 ms per turn.</li>
+                    <li><strong>Answers that are checked:</strong> two agents work on a question in parallel, then an AI judge picks the answer backed by evidence in under 2.5 seconds.</li>
+                    <li><strong>Memory across video, voice and text:</strong> a multimodal RAG pipeline remembers the whole visit, so one search finds anything seen or said.</li>
+                    <li><strong>Real-time voice AI:</strong> hands-free, two-way conversation with a Hinglish-aware wake word.</li>
+                    <li><strong>Reports without the paperwork:</strong> photos and voice notes become compliance PDFs.</li>
+                    <li><strong>Built for production:</strong> automatic failover, fallbacks when confidence is low, role-based access, and sessions that survive a lost connection.</li>
                 </ul>
-                <div class="tech-pills" style="margin-bottom: 24px;">
-                    <span class="pill">Multi-Agent</span><span class="pill">Gemini Live</span><span class="pill">Multimodal RAG</span><span class="pill">Vertex AI</span><span class="pill">pgvector</span><span class="pill">FastAPI</span><span class="pill">React Native</span><span class="pill">Supabase</span>
-                </div>
+                <div class="tech-pills"><span class="pill">Multi-Agent Orchestration</span><span class="pill">Multimodal RAG</span><span class="pill">LLM-as-a-Judge</span><span class="pill">Gemini Live</span><span class="pill">Vertex AI</span><span class="pill">pgvector</span><span class="pill">FastAPI</span><span class="pill">React Native</span><span class="pill">Supabase</span></div>
             </div>
-            
-            <!-- 2. AI Field Service Platform -->
-            <div class="project-card" data-aos="fade-up">
-                <div class="project-header">
-                    <span class="tag tag-purple">Enterprise AI · Estonia</span>
-                    <i data-lucide="shield" style="color:var(--text-muted)"></i>
-                </div>
-                <h3>AI Field Service Platform</h3>
-                <p style="font-size:13px;color:var(--accent-cyan);margin:-8px 0 12px;font-weight:500;">ParnuAI OÜ · May 2026 – Present</p>
-                <p>Sole engineer across 5 production codebases, including an iOS/Android app live on the App Store. Includes an AI video processing pipeline using Google Gemini VLM — video chunking, transcription, SOP compliance analysis & automated structured report generation. RAG pipeline with pgvector + 6 Supabase Edge Functions. Admin and analytics dashboards and a customer portal, deployed with GitHub CI/CD.</p>
-                <div class="tech-pills" style="margin-bottom: 24px;">
-                    <span class="pill">Gemini VLM</span><span class="pill">RAG</span><span class="pill">pgvector</span><span class="pill">Supabase</span><span class="pill">React Native</span><span class="pill">React.js</span><span class="pill">Vercel</span>
-                </div>
+            <div class="project-card">
+                <span class="tag">Enterprise platform, Estonia</span>
+                <h3>Enterprise field service platform</h3>
+                <p class="project-meta">ParnuAI OÜ, May 2026 – Present</p>
+                <p>The complete product behind the copilot: iOS and Android app (live on the App Store), real-time AI backend, admin and analytics dashboards, and a customer portal. AI reviews job videos, checks that procedures were followed and writes the report. Five production codebases, one engineer.</p>
+                <div class="tech-pills"><span class="pill">Gemini Vision</span><span class="pill">RAG</span><span class="pill">React Native</span><span class="pill">Next.js</span><span class="pill">FastAPI</span><span class="pill">Supabase</span><span class="pill">CI/CD</span></div>
             </div>
-
-            <!-- 2. AI Warehouse Monitoring Copilot -->
-            <div class="project-card" data-aos="fade-up" data-aos-delay="100">
-                <div class="project-header">
-                    <span class="tag tag-cyan">Computer Vision · Freelance</span>
-                    <i data-lucide="camera" style="color:var(--text-muted)"></i>
-                </div>
-                <h3>AI Warehouse Monitoring Copilot</h3>
-                <p style="font-size:13px;color:var(--accent-cyan);margin:-8px 0 12px;font-weight:500;">Apr–May 2026</p>
-                <p>CCTV image → GPT-4o vision generates WAMS safety reports. Built end-to-end RAG pipeline with Pinecone (3072-dim), multi-turn chat with real-time GPT-4o vision and context-aware image locking. FastAPI + React deployed on Render with Cloudinary CDN and auto-deploy from GitHub.</p>
-                <div class="tech-pills" style="margin-bottom: 24px;">
-                    <span class="pill">GPT-4o Vision</span><span class="pill">RAG</span><span class="pill">Pinecone</span><span class="pill">FastAPI</span><span class="pill">React</span><span class="pill">Cloudinary</span><span class="pill">Render</span>
-                </div>
+            <div class="project-card">
+                <span class="tag">Computer vision and RAG, freelance</span>
+                <h3>AI safety monitoring for warehouses</h3>
+                <p class="project-meta">Codenscious.ai, Apr – May 2026</p>
+                <p>Turns ordinary CCTV into an AI safety inspector. It understands the scene, writes a structured safety report and answers follow-up questions through a RAG chat. Built end to end and deployed to the cloud.</p>
+                <div class="tech-pills"><span class="pill">GPT-4o Vision</span><span class="pill">RAG</span><span class="pill">Pinecone</span><span class="pill">FastAPI</span><span class="pill">React</span><span class="pill">Render</span></div>
             </div>
-
-            <!-- 1. Tark Peer -->
-            <div class="project-card" data-aos="fade-up" style="border-color: rgba(240,84,35,0.2);">
-                <div class="project-header">
-                    <span class="tag" style="background:rgba(240,84,35,0.1);color:#F05423;">Mobile App · Personal</span>
-                    <i data-lucide="smartphone" style="color:var(--text-muted)"></i>
-                </div>
-                <h3 style="display:flex;align-items:center;gap:10px;">
-                    Tark Peer
-                    <img src="images/tark-peer-icon.png" alt="" style="width:28px;height:28px;border-radius:7px;background:#fff;">
-                </h3>
-                <p>English conversation practice app — live Agora RTC voice calls with random partners, 5 progressive learning levels with 75+ topics, 5 interactive games (Vocab Quiz, Word Scramble, Dictation, Pronunciation, Fill-in-Blanks), friend system, real-time chat, and progress tracking.</p>
-                <div class="tech-pills" style="margin-bottom: 24px;">
-                    <span class="pill">Flutter</span><span class="pill">FastAPI</span><span class="pill">Supabase</span><span class="pill">Agora RTC</span><span class="pill">Redis</span><span class="pill">WebSocket</span>
-                </div>
-                <a href="tark-peer.html" class="btn btn-outline" style="align-self:flex-start;width:100%;border-color:#F05423;color:#F05423;">View App & Download</a>
+            <div class="project-card">
+                <span class="tag">Vision AI, UK client</span>
+                <h3>AI electrician in a smart helmet</h3>
+                <p>A helmet that spots electrical faults in real time and guides the worker through the fix, step by step. Runs on a vision-language model I fine-tuned on images from the electrical domain.</p>
+                <div class="tech-pills"><span class="pill">Vision-Language Models</span><span class="pill">LoRA Fine-Tuning</span><span class="pill">PyTorch</span><span class="pill">Hugging Face</span><span class="pill">FastAPI</span></div>
             </div>
-
-            <!-- 3. AI Electrician Assistant -->
-            <div class="project-card" data-aos="fade-up">
-                <div class="project-header">
-                    <span class="tag tag-blue">VLM · United Kingdom</span>
-                    <i data-lucide="zap" style="color:var(--text-muted)"></i>
-                </div>
-                <h3>AI Electrician Assistant — Smart Helmet</h3>
-                <p>VLM-based smart helmet system for real-time electrical fault detection and resolution. Fine-tuned models with LoRA for domain-specific image understanding. AI generates step-by-step repair solutions. FastAPI-based real-time inference pipeline for seamless vision-language processing.</p>
-                <div class="tech-pills" style="margin-bottom: 24px;">
-                    <span class="pill">VLMs</span><span class="pill">LoRA</span><span class="pill">PyTorch</span><span class="pill">Transformers</span><span class="pill">FastAPI</span><span class="pill">TorchAudio</span>
-                </div>
+            <div class="project-card">
+                <span class="tag">Voice AI agent</span>
+                <h3>Autonomous AI sales agent</h3>
+                <p class="project-meta">Codenscious Technologies</p>
+                <p>Calls leads, holds a natural conversation, works out who is interested and updates the CRM by itself. A complete voice AI pipeline, from phone call to qualified lead.</p>
+                <div class="tech-pills"><span class="pill">AI Agents</span><span class="pill">n8n</span><span class="pill">Twilio</span><span class="pill">ElevenLabs</span><span class="pill">LLMs</span><span class="pill">Webhooks</span></div>
             </div>
-
-            <!-- 4. AI Sales Agent -->
-            <div class="project-card" data-aos="fade-up" data-aos-delay="100">
-                <div class="project-header">
-                    <span class="tag tag-cyan">Agentic AI</span>
-                    <i data-lucide="cpu" style="color:var(--text-muted)"></i>
-                </div>
-                <h3>AI Sales Agent — Agentic System</h3>
-                <p style="font-size:13px;color:var(--accent-cyan);margin:-8px 0 12px;font-weight:500;">Codenscious Technologies</p>
-                <p>Autonomous AI agent that makes outbound calls, conducts human-like conversations and delivers personalized sales pitches. LLM-based intent detection qualifies leads (interested / not interested / follow-up). Automated CRM updates via webhook pipelines logging conversation insights and lead status into Google Sheets.</p>
-                <div class="tech-pills" style="margin-bottom: 24px;">
-                    <span class="pill">n8n</span><span class="pill">Twilio</span><span class="pill">ElevenLabs</span><span class="pill">LLMs</span><span class="pill">Webhooks</span><span class="pill">Google Sheets</span>
-                </div>
+            <div class="project-card">
+                <span class="tag">Robotics and computer vision, USA client</span>
+                <h3>AI vision for a warehouse robot</h3>
+                <p class="project-meta">Arcap REIT AI Solutions, 2025</p>
+                <p>Gives a warehouse robot eyes and a sense of direction: it detects objects with 90%+ accuracy and learns better paths through the warehouse with reinforcement learning.</p>
+                <div class="tech-pills"><span class="pill">Computer Vision</span><span class="pill">CNN</span><span class="pill">Reinforcement Learning</span><span class="pill">PyTorch</span><span class="pill">FastAPI</span></div>
             </div>
-
-            <!-- 5. Warehouse Robot -->
-            <div class="project-card" data-aos="fade-up">
-                <div class="project-header">
-                    <span class="tag tag-purple">Computer Vision · USA</span>
-                    <i data-lucide="eye" style="color:var(--text-muted)"></i>
-                </div>
-                <h3>Warehouse Robot — Object Detection</h3>
-                <p>AI-based warehouse robot using CNN for real-time object detection and Reinforcement Learning for dynamic path optimization. Achieved 90%+ detection accuracy in real-time scenarios. Built FastAPI endpoints for visualization and system interaction.</p>
-                <div class="tech-pills" style="margin-bottom: 24px;">
-                    <span class="pill">CNN</span><span class="pill">Reinforcement Learning</span><span class="pill">PyTorch</span><span class="pill">FastAPI</span>
-                </div>
+            <div class="project-card">
+                <span class="tag">My own product, Android</span>
+                <h3>Tark Peer</h3>
+                <p>A live-voice app for practising spoken English with real people. I designed, built and released the whole product: real-time calling, matchmaking, chat, games and progress tracking.</p>
+                <div class="tech-pills"><span class="pill">Flutter</span><span class="pill">FastAPI</span><span class="pill">Agora RTC</span><span class="pill">Redis</span><span class="pill">WebSocket</span><span class="pill">Supabase</span></div>
+                <a href="tark-peer.html" class="btn btn-outline" style="align-self:flex-start;margin-top:20px">See the app</a>
             </div>
-
         </div>
     </section>
 
@@ -166,7 +114,7 @@
           <div>
             <p class="footer-name">Vijay Bairagi</p>
             <p class="footer-title">
-              Full-Stack AI/ML Engineer | Agentic & Multimodal AI
+              Full-Stack AI/ML Engineer, Agentic and Multimodal AI
             </p>
           </div>
         </div>
@@ -222,7 +170,6 @@
       </div>
     </footer>
 
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
     <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
     <script>
       document.addEventListener('DOMContentLoaded', () => {
