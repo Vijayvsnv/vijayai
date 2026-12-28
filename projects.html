@@ -4,8 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Projects | Vijay Bairagi</title>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/pages.css">
 </head>
@@ -22,7 +21,7 @@
                 <a href="services.html">Services</a>
                 <a href="projects.html">Projects</a>
                 <a href="contact.html">Contact</a>
-                <a href="tark-peer.html" style="color:#F05423;font-weight:600;display:flex;align-items:center;gap:6px;"><img src="images/tark-peer-icon.png" style="width:18px;height:18px;border-radius:4px;object-fit:contain;background:#fff;" alt="">Tark Peer</a>
+                <a href="tark-peer.html">Tark Peer</a>
             </div>
             <a href="contact.html" class="btn btn-primary nav-btn">Hire Me</a>
             <button class="hamburger" id="hamburger-btn">
@@ -37,11 +36,11 @@
         <a href="services.html">Services</a>
         <a href="projects.html">Projects</a>
         <a href="contact.html">Contact</a>
-        <a href="tark-peer.html" style="color:#F05423;font-weight:600;display:flex;align-items:center;gap:8px;"><img src="images/tark-peer-icon.png" style="width:20px;height:20px;border-radius:4px;background:#fff;" alt="">Tark Peer</a>
+        <a href="tark-peer.html">Tark Peer</a>
     </div>
 
     <header class="page-hero">
-        <div class="container" data-aos="fade-up">
+        <div class="container">
             <h1 class="page-title"><span>Projects</span></h1>
             <p class="page-subtitle">A selection of my recent AI & ML work</p>
         </div>
@@ -51,20 +50,20 @@
         <div class="grid-2">
 
             <!-- Flagship: Smart Glasses Copilot -->
-            <div class="project-card" data-aos="fade-up" style="grid-column:1/-1;border-color:rgba(0,212,255,0.3);">
+            <div class="project-card is-lead">
                 <div class="project-header">
-                    <span class="tag tag-cyan">Flagship · Agentic + Multimodal AI</span>
+                    <span class="tag">Flagship, Agentic + Multimodal AI</span>
                     <i data-lucide="glasses" style="color:var(--text-muted)"></i>
                 </div>
                 <h3>Agentic Vision Copilot on Smart Glasses</h3>
-                <p style="font-size:13px;color:var(--accent-cyan);margin:-8px 0 12px;font-weight:500;">ParnuAI OÜ · May 2026 – Present</p>
+                <p style="font-size:13px;color:var(--accent-cyan);margin:-8px 0 12px;font-weight:500;">ParnuAI OÜ, May 2026 – Present</p>
                 <p style="margin-bottom:12px;">Smart glasses that see what a field technician sees, hear their questions and answer in real time, across visits that last hours.</p>
                 <ul style="color:var(--text-muted);line-height:1.7;margin:0 0 24px;padding-left:20px;">
-                    <li><strong style="color:#fff;">Multi-agent system:</strong> a Gemini function-calling router delegates to 4 specialist agents. A pre-router that needs no LLM call saves ~800 ms per turn.</li>
-                    <li><strong style="color:#fff;">LLM-as-a-Judge:</strong> live vision and retrieval agents answer in parallel, and a judge model picks the grounded answer in under 2.5 s.</li>
-                    <li><strong style="color:#fff;">Cross-modal memory:</strong> video frames, captions and voice transcripts share one embedding space, so one query searches all three.</li>
-                    <li><strong style="color:#fff;">Real-time voice:</strong> two-way Gemini Live sessions with a Hinglish-aware wake word and tool calling.</li>
-                    <li><strong style="color:#fff;">Question to report:</strong> answers plain-language questions over job data, and turns photos and voice notes into compliance PDFs.</li>
+                    <li><strong>Multi-agent system:</strong> a Gemini function-calling router delegates to 4 specialist agents. A pre-router that needs no LLM call saves ~800 ms per turn.</li>
+                    <li><strong>LLM-as-a-Judge:</strong> live vision and retrieval agents answer in parallel, and a judge model picks the grounded answer in under 2.5 s.</li>
+                    <li><strong>Cross-modal memory:</strong> video frames, captions and voice transcripts share one embedding space, so one query searches all three.</li>
+                    <li><strong>Real-time voice:</strong> two-way Gemini Live sessions with a Hinglish-aware wake word and tool calling.</li>
+                    <li><strong>Question to report:</strong> answers plain-language questions over job data, and turns photos and voice notes into compliance PDFs.</li>
                 </ul>
                 <div class="tech-pills" style="margin-bottom: 24px;">
                     <span class="pill">Multi-Agent</span><span class="pill">Gemini Live</span><span class="pill">Multimodal RAG</span><span class="pill">Vertex AI</span><span class="pill">pgvector</span><span class="pill">FastAPI</span><span class="pill">React Native</span><span class="pill">Supabase</span>
@@ -72,13 +71,13 @@
             </div>
             
             <!-- 2. AI Field Service Platform -->
-            <div class="project-card" data-aos="fade-up">
+            <div class="project-card">
                 <div class="project-header">
-                    <span class="tag tag-purple">Enterprise AI · Estonia</span>
+                    <span class="tag">Enterprise AI, Estonia</span>
                     <i data-lucide="shield" style="color:var(--text-muted)"></i>
                 </div>
                 <h3>AI Field Service Platform</h3>
-                <p style="font-size:13px;color:var(--accent-cyan);margin:-8px 0 12px;font-weight:500;">ParnuAI OÜ · May 2026 – Present</p>
+                <p style="font-size:13px;color:var(--accent-cyan);margin:-8px 0 12px;font-weight:500;">ParnuAI OÜ, May 2026 – Present</p>
                 <p>Sole engineer across 5 production codebases, including an iOS/Android app live on the App Store. Includes an AI video processing pipeline using Google Gemini VLM — video chunking, transcription, SOP compliance analysis & automated structured report generation. RAG pipeline with pgvector + 6 Supabase Edge Functions. Admin and analytics dashboards and a customer portal, deployed with GitHub CI/CD.</p>
                 <div class="tech-pills" style="margin-bottom: 24px;">
                     <span class="pill">Gemini VLM</span><span class="pill">RAG</span><span class="pill">pgvector</span><span class="pill">Supabase</span><span class="pill">React Native</span><span class="pill">React.js</span><span class="pill">Vercel</span>
@@ -86,9 +85,9 @@
             </div>
 
             <!-- 2. AI Warehouse Monitoring Copilot -->
-            <div class="project-card" data-aos="fade-up" data-aos-delay="100">
+            <div class="project-card">
                 <div class="project-header">
-                    <span class="tag tag-cyan">Computer Vision · Freelance</span>
+                    <span class="tag">Computer Vision, Freelance</span>
                     <i data-lucide="camera" style="color:var(--text-muted)"></i>
                 </div>
                 <h3>AI Warehouse Monitoring Copilot</h3>
@@ -100,9 +99,9 @@
             </div>
 
             <!-- 1. Tark Peer -->
-            <div class="project-card" data-aos="fade-up" style="border-color: rgba(240,84,35,0.2);">
+            <div class="project-card">
                 <div class="project-header">
-                    <span class="tag" style="background:rgba(240,84,35,0.1);color:#F05423;">Mobile App · Personal</span>
+                    <span class="tag">Mobile App, Personal</span>
                     <i data-lucide="smartphone" style="color:var(--text-muted)"></i>
                 </div>
                 <h3 style="display:flex;align-items:center;gap:10px;">
@@ -113,13 +112,13 @@
                 <div class="tech-pills" style="margin-bottom: 24px;">
                     <span class="pill">Flutter</span><span class="pill">FastAPI</span><span class="pill">Supabase</span><span class="pill">Agora RTC</span><span class="pill">Redis</span><span class="pill">WebSocket</span>
                 </div>
-                <a href="tark-peer.html" class="btn btn-outline" style="align-self:flex-start;width:100%;border-color:#F05423;color:#F05423;">View App & Download</a>
+                <a href="tark-peer.html" class="btn btn-outline" style="align-self:flex-start;">View App & Download</a>
             </div>
 
             <!-- 3. AI Electrician Assistant -->
-            <div class="project-card" data-aos="fade-up">
+            <div class="project-card">
                 <div class="project-header">
-                    <span class="tag tag-blue">VLM · United Kingdom</span>
+                    <span class="tag">VLM, United Kingdom</span>
                     <i data-lucide="zap" style="color:var(--text-muted)"></i>
                 </div>
                 <h3>AI Electrician Assistant — Smart Helmet</h3>
@@ -130,9 +129,9 @@
             </div>
 
             <!-- 4. AI Sales Agent -->
-            <div class="project-card" data-aos="fade-up" data-aos-delay="100">
+            <div class="project-card">
                 <div class="project-header">
-                    <span class="tag tag-cyan">Agentic AI</span>
+                    <span class="tag">Agentic AI</span>
                     <i data-lucide="cpu" style="color:var(--text-muted)"></i>
                 </div>
                 <h3>AI Sales Agent — Agentic System</h3>
@@ -144,9 +143,9 @@
             </div>
 
             <!-- 5. Warehouse Robot -->
-            <div class="project-card" data-aos="fade-up">
+            <div class="project-card">
                 <div class="project-header">
-                    <span class="tag tag-purple">Computer Vision · USA</span>
+                    <span class="tag">Computer Vision, USA</span>
                     <i data-lucide="eye" style="color:var(--text-muted)"></i>
                 </div>
                 <h3>Warehouse Robot — Object Detection</h3>
@@ -166,7 +165,7 @@
           <div>
             <p class="footer-name">Vijay Bairagi</p>
             <p class="footer-title">
-              Full-Stack AI/ML Engineer | Agentic & Multimodal AI
+              Full-Stack AI/ML Engineer, Agentic and Multimodal AI
             </p>
           </div>
         </div>
@@ -222,7 +221,6 @@
       </div>
     </footer>
 
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
     <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
     <script>
       document.addEventListener('DOMContentLoaded', () => {

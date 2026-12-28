@@ -4,8 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>About | Vijay Bairagi</title>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/pages.css">
 </head>
@@ -22,7 +21,7 @@
                 <a href="services.html">Services</a>
                 <a href="projects.html">Projects</a>
                 <a href="contact.html">Contact</a>
-                <a href="tark-peer.html" style="color:#F05423;font-weight:600;display:flex;align-items:center;gap:6px;"><img src="images/tark-peer-icon.png" style="width:18px;height:18px;border-radius:4px;object-fit:contain;background:#fff;" alt="">Tark Peer</a>
+                <a href="tark-peer.html">Tark Peer</a>
             </div>
             <a href="contact.html" class="btn btn-primary nav-btn">Hire Me</a>
             <button class="hamburger" id="hamburger-btn">
@@ -37,12 +36,12 @@
         <a href="services.html">Services</a>
         <a href="projects.html">Projects</a>
         <a href="contact.html">Contact</a>
-        <a href="tark-peer.html" style="color:#F05423;font-weight:600;display:flex;align-items:center;gap:8px;"><img src="images/tark-peer-icon.png" style="width:20px;height:20px;border-radius:4px;background:#fff;" alt="">Tark Peer</a>
+        <a href="tark-peer.html">Tark Peer</a>
     </div>
 
     <!-- Page Hero -->
     <header class="page-hero">
-        <div class="container" data-aos="fade-up">
+        <div class="container">
             <h1 class="page-title"><span>About Me</span></h1>
         </div>
     </header>
@@ -50,20 +49,12 @@
     <!-- Bio & Stats -->
     <section class="section container">
         <div class="grid-2">
-            <div data-aos="fade-right">
-                <div class="hero-photo-container">
-                  <img src="images/profile.jpg.jpeg"
-                       alt="Vijay Bairagi"
-                       onerror="this.style.display='none';
-                       this.nextElementSibling.style.display='flex'">
-                  <div class="photo-fallback" style="display:none">
-                    <i data-lucide="user" style="width:80px;height:80px;color:#00d4ff;opacity:0.5"></i>
-                  </div>
-                </div>
+            <div>
+                <img class="about-portrait" src="images/profile.jpg.jpeg" alt="Vijay Bairagi">
             </div>
-            <div data-aos="fade-left">
+            <div>
                 <p style="font-size: 17px; line-height: 1.9; color: var(--text-muted); margin-bottom: 32px;">
-                    <strong style="color: white;">Full-Stack AI/ML Engineer building production agentic and multimodal AI.</strong><br><br>
+                    <strong style="color: var(--text-main);">Full-Stack AI/ML Engineer building production agentic and multimodal AI.</strong><br><br>
                     Building AI systems professionally since August 2025, across Agentic AI, Generative AI, and production AI/ML pipelines. Currently the sole engineer on a live enterprise AI platform. Worked with international clients across India, Estonia, UK, and USA — delivering LLM-powered apps, RAG systems, VLMs, and end-to-end AI pipelines.<br><br>
                     <span style="color:var(--accent-cyan);">Open to full-time AI Engineer roles, remote or with relocation.</span>
                 </p>
@@ -87,10 +78,10 @@
 
     <!-- Experience Timeline -->
     <section class="section container">
-        <h2 class="section-title" data-aos="fade-up">Experience & Education</h2>
+        <h2 class="section-title">Experience & Education</h2>
         <div class="timeline">
 
-            <div class="timeline-item" data-aos="fade-up">
+            <div class="timeline-item">
                 <div class="timeline-dot"></div>
                 <div class="timeline-content">
                     <span class="timeline-date">May 2026 – Present</span>
@@ -99,7 +90,7 @@
                 </div>
             </div>
 
-            <div class="timeline-item" data-aos="fade-up">
+            <div class="timeline-item">
                 <div class="timeline-dot"></div>
                 <div class="timeline-content">
                     <span class="timeline-date">Apr 2026 – May 2026</span>
@@ -108,7 +99,7 @@
                 </div>
             </div>
 
-            <div class="timeline-item" data-aos="fade-up">
+            <div class="timeline-item">
                 <div class="timeline-dot"></div>
                 <div class="timeline-content">
                     <span class="timeline-date">Jan 2026 – Apr 2026</span>
@@ -117,7 +108,7 @@
                 </div>
             </div>
 
-            <div class="timeline-item" data-aos="fade-up">
+            <div class="timeline-item">
                 <div class="timeline-dot"></div>
                 <div class="timeline-content">
                     <span class="timeline-date">Aug 2025 – Dec 2025</span>
@@ -126,7 +117,7 @@
                 </div>
             </div>
 
-            <div class="timeline-item" data-aos="fade-up">
+            <div class="timeline-item">
                 <div class="timeline-dot"></div>
                 <div class="timeline-content">
                     <span class="timeline-date">2025</span>
@@ -134,7 +125,7 @@
                 </div>
             </div>
 
-            <div class="timeline-item" data-aos="fade-up">
+            <div class="timeline-item">
                 <div class="timeline-dot"></div>
                 <div class="timeline-content">
                     <span class="timeline-date">Apr 2024 – Apr 2025</span>
@@ -147,8 +138,8 @@
 
     <!-- Tech Stack -->
     <section class="section container">
-        <h2 class="section-title" data-aos="fade-up">Tech Stack</h2>
-        <div data-aos="fade-up">
+        <h2 class="section-title">Tech Stack</h2>
+        <div>
             <div class="tech-category">
                 <h4>Agentic AI & Orchestration</h4>
                 <div class="tech-pills">
@@ -195,7 +186,7 @@
           <div>
             <p class="footer-name">Vijay Bairagi</p>
             <p class="footer-title">
-              Full-Stack AI/ML Engineer | Agentic & Multimodal AI
+              Full-Stack AI/ML Engineer, Agentic and Multimodal AI
             </p>
           </div>
         </div>
@@ -251,7 +242,6 @@
       </div>
     </footer>
 
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
     <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
     <script>
       document.addEventListener('DOMContentLoaded', () => {
