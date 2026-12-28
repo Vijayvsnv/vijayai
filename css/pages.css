@@ -39,6 +39,13 @@ header.hero .page-subtitle { margin-inline: auto; }
 .flow-agents li { background: #fff; border: 1px solid var(--accent); border-radius: 6px; padding: 9px 14px; font-size: 15.5px; color: var(--text-muted); }
 .flow-agents strong { color: var(--text-main); }
 
+.proof { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px 32px; margin: 0; padding: 32px 0 56px; border-top: 1px solid var(--border-color); }
+.proof dt { font-size: 30px; font-weight: 700; letter-spacing: -0.02em; line-height: 1.2; }
+.proof dd { margin: 4px 0 0; font-size: 16px; line-height: 1.45; color: var(--text-muted); }
+.skills { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px 40px; }
+.skills h3 { font-size: 20px; margin: 0 0 6px; }
+.skills p { margin: 0; color: var(--text-muted); }
+
 /* Projects: ruled entries, not boxes */
 .project-card { display: flex; flex-direction: column; border-top: 2px solid var(--text-main); padding-top: 20px; }
 .project-card.is-lead { grid-column: 1 / -1; background: var(--surface); border-top-color: var(--accent); padding: 32px; }
@@ -46,6 +53,9 @@ header.hero .page-subtitle { margin-inline: auto; }
 .project-header svg, .project-header i { display: none; }
 .tag { font-size: 15px; color: var(--text-muted); }
 .project-card h3 { font-size: 24px; margin: 0 0 14px; }
+.project-card .project-meta { font-size: 15px; margin: -8px 0 12px; }
+.project-card ul { color: var(--text-muted); margin: 0 0 24px; padding-left: 20px; }
+.project-card li { margin-bottom: 6px; }
 .project-card p { color: var(--text-muted); margin: 0 0 20px; }
 .project-card ul { max-width: 85ch; }
 .project-card ul strong { color: var(--text-main) !important; }
@@ -121,6 +131,7 @@ a.contact-info-card:hover p { color: var(--accent); }
   .hero-content { grid-template-columns: minmax(0, 1fr) 220px; gap: 40px; padding-block: 56px; }
   .grid-2 { grid-template-columns: minmax(0, 1fr); }
   .grid-3, .grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .proof, .skills { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .flow { grid-template-columns: 1fr; }
   .flow-link { width: 2px; height: 28px; margin-inline: auto; }
   .flow-link::after { right: auto; left: -4px; top: auto; bottom: 0; border: 5px solid transparent; border-top: 8px solid var(--accent); border-bottom: 0; }
@@ -135,6 +146,8 @@ a.contact-info-card:hover p { color: var(--accent); }
   .page-hero { padding: 104px 0 36px; }
   .section, .flagship { padding-block: 48px; }
   .grid-3, .grid-4 { grid-template-columns: minmax(0, 1fr); }
+  .skills { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+  .proof dt { font-size: 24px; }
   .roles li, .timeline-content, .tech-category { grid-template-columns: minmax(0, 1fr); }
   .timeline-desc { grid-column: 1; }
   .project-card.is-lead, .contact-form, .service-card { padding: 22px; }
