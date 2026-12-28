@@ -68,10 +68,10 @@ document.addEventListener('DOMContentLoaded', () => {
     // 6. Typing Animation Upgrade
     const phrases = [
       "AI Agents",
-      "Sales Bots",
+      "Voice Agents",
       "RAG Systems",
       "AI Workflows",
-      "Agentic AI"
+      "Vision Agents"
     ];
     let phraseIndex = 0;
     let charIndex = 0;
