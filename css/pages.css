@@ -140,7 +140,7 @@ a.contact-info-card:hover p { color: var(--accent); }
 @media (max-width: 700px) {
   .hero-content { grid-template-columns: minmax(0, 1fr); gap: 28px; padding-block: 36px 48px; }
   .hero-image { order: -1; }
-  .hero-portrait { width: 136px; aspect-ratio: 1; }
+  .hero-portrait { width: 136px; aspect-ratio: 1; object-position: center top; }
   .hero-btns .btn { flex: 1 1 140px; }
 
   .page-hero { padding: 104px 0 36px; }
