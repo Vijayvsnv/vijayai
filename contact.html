@@ -18,12 +18,10 @@
             <div class="nav-links">
                 <a href="index.html">Home</a>
                 <a href="about.html">About</a>
-                <a href="services.html">Services</a>
                 <a href="projects.html">Projects</a>
                 <a href="contact.html">Contact</a>
-                <a href="tark-peer.html">Tark Peer</a>
             </div>
-            <a href="contact.html" class="btn btn-primary nav-btn">Hire Me</a>
+            <a href="Vijay_Bairagi_Resume.pdf" download class="btn btn-primary nav-btn">Download resume</a>
             <button class="hamburger" id="hamburger-btn">
                 <i data-lucide="menu"></i>
             </button>
@@ -32,15 +30,14 @@
     <div class="mobile-menu" id="mobile-menu">
         <a href="index.html">Home</a>
         <a href="about.html">About</a>
-        <a href="services.html">Services</a>
         <a href="projects.html">Projects</a>
         <a href="contact.html">Contact</a>
-        <a href="tark-peer.html">Tark Peer</a>
+        <a href="Vijay_Bairagi_Resume.pdf" download>Download resume</a>
     </div>
 
     <header class="page-hero">
         <div class="container">
-            <h1 class="page-title"><span>Let's put AI to work</span></h1>
+            <h1 class="page-title"><span>Contact me</span></h1>
             <p class="page-subtitle">Open to full-time AI Engineer roles, remote or with relocation</p>
         </div>
     </header>
@@ -109,46 +106,39 @@
                         <p>github.com/Vijayvsnv</p>
                     </div>
                 </a>
+                <a href="https://wa.me/919680873141" target="_blank" rel="noopener" class="contact-info-card">
+                    <div class="icon-box" style="margin-bottom:0;"><i data-lucide="message-circle"></i></div>
+                    <div class="contact-info-text">
+                        <h4>WhatsApp</h4>
+                        <p>Message me</p>
+                    </div>
+                </a>
+                <a href="Vijay_Bairagi_Resume.pdf" download class="contact-info-card">
+                    <div class="icon-box" style="margin-bottom:0;"><i data-lucide="file-text"></i></div>
+                    <div class="contact-info-text">
+                        <h4>Resume</h4>
+                        <p>Download PDF</p>
+                    </div>
+                </a>
             </div>
             
             <div>
-                <div style="display:flex; flex-direction:column; gap:16px; margin-bottom:32px;">
-                    <a href="https://wa.me/919680873141" target="_blank" class="whatsapp-btn">
-                        <i data-lucide="message-circle" style="width:20px;height:20px"></i>
-                        Chat on WhatsApp
-                    </a>
-                    <a href="mailto:vijayvaishnav906@gmail.com?subject=Book a Call — Portfolio Inquiry" class="call-btn">
-                        <i data-lucide="calendar" style="width:20px;height:20px"></i>
-                        Book a Free Call
-                    </a>
-                </div>
-                
                 <form id="contact-form" class="contact-form">
                   <div class="form-group">
-                    <label>Your Name</label>
-                    <input type="text" id="form-name" 
-                           placeholder="John Doe" required>
+                    <label for="form-name">Your name</label>
+                    <input type="text" id="form-name" autocomplete="name" required>
                   </div>
                   <div class="form-group">
-                    <label>Your Email</label>
-                    <input type="email" id="form-email" 
-                           placeholder="john@example.com" required>
+                    <label for="form-email">Your email</label>
+                    <input type="email" id="form-email" autocomplete="email" required>
                   </div>
                   <div class="form-group">
-                    <label>Message</label>
-                    <textarea id="form-message" rows="5" 
-                              placeholder="Tell me about your project..." 
-                              required></textarea>
+                    <label for="form-message">Message</label>
+                    <textarea id="form-message" rows="6" placeholder="Tell me about the role or your team" required></textarea>
                   </div>
-                  <button type="button" onclick="sendEmail()" 
-                          class="btn btn-filled btn-submit" style="width:100%; border:none;">
-                    Send Message
-                  </button>
-                  <p id="form-success" 
-                     style="display:none;color:#0f56b3; 
-                     margin-top:12px;text-align:center">
-                    Opening your email client...
-                  </p>
+                  <input type="text" id="form-honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
+                  <button type="submit" id="form-submit" class="btn btn-filled">Send message</button>
+                  <p id="form-status" role="status" class="form-status" hidden></p>
                 </form>
             </div>
         </div>
@@ -169,7 +159,6 @@
         <div class="footer-links">
           <a href="index.html">Home</a>
           <a href="about.html">About</a>
-          <a href="services.html">Services</a>
           <a href="projects.html">Projects</a>
           <a href="contact.html">Contact</a>
         </div>
@@ -223,35 +212,44 @@
         lucide.createIcons();
       });
 
-      function sendEmail() {
-        const name = document.getElementById('form-name').value;
-        const email = document.getElementById('form-email').value;
-        const message = document.getElementById('form-message').value;
-        
-        if(!name || !email || !message) {
-          alert('Please fill all fields');
-          return;
+      const form = document.getElementById('contact-form');
+      const field = id => document.getElementById(id).value.trim();
+
+      form.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        const button = document.getElementById('form-submit');
+        const status = document.getElementById('form-status');
+        const name = field('form-name'), email = field('form-email'), message = field('form-message');
+        if (field('form-honey')) return;
+
+        button.disabled = true;
+        button.textContent = 'Sending...';
+        status.hidden = true;
+        try {
+          // FormSubmit forwards the message to this inbox. The site has no backend.
+          const res = await fetch('https://formsubmit.co/ajax/vijayvaishnav906@gmail.com', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+            body: JSON.stringify({ name, email, message, _subject: 'Portfolio message from ' + name, _template: 'table' })
+          });
+          const data = await res.json();
+          if (!res.ok || String(data.success) !== 'true') throw new Error(data.message || 'Not sent');
+          status.className = 'form-status is-ok';
+          status.textContent = 'Message sent. I will reply to ' + email + '.';
+          form.reset();
+        } catch (err) {
+          console.error('Contact form:', err);
+          const link = document.createElement('a');
+          link.className = 'text-link';
+          link.textContent = 'Send it by email instead';
+          link.href = 'mailto:vijayvaishnav906@gmail.com?subject=' + encodeURIComponent('Portfolio message from ' + name) + '&body=' + encodeURIComponent(message);
+          status.className = 'form-status is-error';
+          status.replaceChildren('Your message was not sent. ', link, '.');
         }
-        
-        const subject = encodeURIComponent(
-          'Portfolio Inquiry from ' + name
-        );
-        const body = encodeURIComponent(
-          'Name: ' + name + '\n' +
-          'Email: ' + email + '\n\n' +
-          'Message:\n' + message
-        );
-        
-        const mailtoLink = 
-          'mailto:vijayvaishnav906@gmail.com' +
-          '?subject=' + subject +
-          '&body=' + body;
-        
-        window.location.href = mailtoLink;
-        
-        document.getElementById('form-success')
-          .style.display = 'block';
-      }
+        status.hidden = false;
+        button.disabled = false;
+        button.textContent = 'Send message';
+      });
 
       const params = new URLSearchParams(window.location.search);
       const service = params.get('service');

@@ -161,3 +161,9 @@ a.contact-info-card:hover p { color: var(--accent); }
 /* About intro: small portrait beside the text */
 .about-intro { grid-template-columns: 280px minmax(0, 1fr); gap: 56px; align-items: start; }
 @media (max-width: 700px) { .about-intro { grid-template-columns: minmax(0, 1fr); gap: 24px; } .about-portrait { max-width: 170px; } }
+
+.home-projects { gap: 40px; }
+.form-status { margin: 0; font-size: 16px; }
+.form-status.is-ok { color: var(--accent-green); font-weight: 600; }
+.form-status.is-error { color: #a3261d; }
+.btn:disabled { opacity: .6; cursor: progress; }

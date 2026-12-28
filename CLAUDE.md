@@ -47,3 +47,7 @@ Every page imports both files. All design tokens live as CSS custom properties i
 **Active nav link:** `main.js` auto-detects the active page by filename, but each page also hard-codes `class="active"` on its own nav link as a fallback for direct-open (non-server) scenarios.
 
 **Color palette (`:root` in style.css):** white background, `--accent: #0f56b3`, `--text-main: #142033`, `--text-muted: #526074`, `--surface: #f4f7fa`, `--border-color: #d9e0e8`. `--accent-cyan` and `--accent-blue` are aliases of `--accent`, kept for inline styles.
+
+**Contact form:** `contact.html` posts to FormSubmit, which forwards to the inbox. On failure it shows an error with a mailto link.
+
+**Unlinked pages:** `services.html`, `service-*.html` and `descriptions/` are kept but not linked, and are marked noindex.
